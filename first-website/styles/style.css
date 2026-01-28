@@ -1,0 +1,56 @@
+html {
+  /* px means "pixels". The base font size is now 10 pixels high */
+  font-size: 10px;
+  /* Replace PLACEHOLDER with the font-family property value you got from Google Fonts */
+ font-family: "Roboto", sans-serif;
+ background-color: rgb(247, 247, 247);
+}
+
+
+body {
+  width: 900px;
+  margin: 0 auto;
+  background-color: #ff9500;
+  padding: 30px 20px 20px 20px;
+}
+
+h1{
+  font-size: 50px;
+ margin-bottom: 0;
+ padding: 25px 20px ;
+ color: rgb(52, 142, 245);
+ text-shadow: solid black 20px;
+ -webkit-text-stroke: 1px rgb(0, 0, 0);
+}
+
+p, li {
+  font-size: 16px;
+  line-height: 2;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+p{
+font-size: 30px;
+text-shadow: 1px solid black;
+
+}
+
+img {
+  width: 550px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+
+div.nigeria{
+  text-align: center;
+  font-size: 20px;
+}
+
+p.wow{
+  font-size: 20px;
+  text-shadow: 1px solid black;
+  text-align: left;
+}
+
